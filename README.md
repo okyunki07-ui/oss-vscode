@@ -13,8 +13,8 @@
 2. 쉘 : `chsh`, `echo`, `export`, `alias`, `unalias`, `history`
 3. 파일 액세스 관리 : `chmod`, `umask`, `chown`
 4. 패키지 관리 :
-| 기능 | apt 형식 | apt-get / apt-cache 형식 |
 
+| 기능 | apt 형식 | apt-get / apt-cache 형식 |
 |:---:|:---:|:---:|
 | 패키지 검색 | apt search | apt-cache search |
 | 패키지 정보 검색 | apt show | apt-cache show |
