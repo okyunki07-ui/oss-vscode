@@ -14,13 +14,21 @@
 3. 파일 액세스 관리 : `chmod`, `umask`, `chown`
 4. 패키지 관리 :
 | 기능 | apt 형식 | ~~apt-get / apt-cache 형식~~|
+
 |:---:|:---:|:---:|
+
 | 패키지 검색 | apt search | ~~apt-cache search~~|
+
 | 패키지 정보 검색 | apt show | ~~apt-cache show~~|
+
 | 패키지 정보 업데이트 | apt update | ~~apt-get update~~|
+
 | 패키지 업그레이드 | apt upgrade | ~~apt-get upgrade~~|
+
 | 패키지 설치 | apt install | ~~apt-get install~~|
+
 | 패키지 삭제 | apt autoremove | ~~apt-get autoremove~~|
+
 | 패키지 파일 다운로드 | apt download | ~~apt-get download~~|
 5. 아카이빙/압축 : `tar`, `gzip`, `gunzip`, `bzip2`, `bunzip2`
 6. 프로세스 : `ps`, `pgrep`, `kill`, `sleep`, `jobs`, `fg`, `bg`
